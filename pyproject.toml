@@ -1,0 +1,9 @@
+[project]
+name = "turkey-earthquake-skill"
+version = "0.1.0"
+description = "OpenClaw skill for AFAD latest earthquakes"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["turkiye-afad-deprem/tests"]
+addopts = "-q"
